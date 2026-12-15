@@ -39,6 +39,7 @@ const canonical = `${SITE_URL}${path === '/' ? '/' : path}`;
 const ogUrl = ogImage.startsWith('http') ? ogImage : `${SITE_URL}${ogImage}`;
 const graphes = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 const noindex = robots.includes('noindex');
+import NoelBandeau from '../components/NoelBandeau.astro';
 ---
 <!doctype html>
 <html lang="fr-FR" data-page={page || undefined} data-club={club || undefined}>
@@ -112,6 +113,7 @@ const noindex = robots.includes('noindex');
   </head>
   <body>
     <a class="saut" href="#contenu">Aller au contenu</a>
+    <NoelBandeau />
     <slot />
     <script>
       import '../scripts/boot.js';
