@@ -22,7 +22,7 @@ import { NOEL_FIN, noelActif, lienNoel } from '../data/noel.mjs';
         window.NOEL_VITRINE = { fin: FIN, source: 'stage.boxingcenter.fr', images: '/noel/vitrine/',
           ancre: '.sb-noel, .barre.is-visible', coin: true, bord: function () { return innerWidth >= 980 ? 22 : 10; },
           cache: '[data-tiroir]:not([hidden])', classe: 'nv--sb', etiquette: 'Après le stage' };
-        var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/noel/noel-vitrine.css?v=2'; document.head.appendChild(l);
+        var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/noel/noel-vitrine.css?v=3'; document.head.appendChild(l);
       })();
     </script>
     <div class="sb-noel" role="region" aria-label="Offres de Noël Boxing Center">
@@ -45,7 +45,7 @@ import { NOEL_FIN, noelActif, lienNoel } from '../data/noel.mjs';
         if (window.ResizeObserver) new ResizeObserver(m).observe(b); else addEventListener('resize', m);
       })();
     </script>
-    <script is:inline src="/noel/noel-vitrine.js?v=2" defer></script>
+    <script is:inline src="/noel/noel-vitrine.js?v=3" defer></script>
     <style is:global>
       html[data-noel-fini] .sb-noel, html[data-noel-clos] .sb-noel { display: none !important; }
       /* la barre du site est fixée en haut : le bandeau se pose en bas de l'écran, et la page lui laisse sa place */
